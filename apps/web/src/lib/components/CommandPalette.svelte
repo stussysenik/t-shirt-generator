@@ -2,7 +2,7 @@
   import { onMount } from 'svelte';
   import { goto } from '$app/navigation';
   import { accentColor, appMode } from '../stores/settings';
-  import { Search } from 'lucide-svelte';
+  import { Search } from '@lucide/svelte';
 
   let isOpen = false;
   let query = '';
