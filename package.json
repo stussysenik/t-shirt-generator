@@ -1,0 +1,16 @@
+{
+  "name": "t-shirt-generator",
+  "version": "1.0.0",
+  "description": "White label 3D T-Shirt Customizer",
+  "private": true,
+  "packageManager": "pnpm@11.7.0",
+  "scripts": {
+    "dev": "turbo run dev dev:convex",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "check": "turbo run check"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0"
+  }
+}

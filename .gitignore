@@ -1,0 +1,11 @@
+node_modules
+.svelte-kit
+build
+.env
+.env.*
+!.env.example
+dist
+.turbo
+*.local
+.DS_Store
+.convex
